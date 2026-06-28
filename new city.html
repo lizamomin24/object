@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Property Example</title>
+    <style>
+        body{
+            font-family: Arial;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Add a New Property to an Object</h2>
+
+<p id="demo"></p>
+
+<script>
+let person = {
+    name: "Amit",
+    age: 25
+};
+
+// Before adding city
+let output = "<b>Before Adding City:</b><br>";
+output += "Name: " + person.name + "<br>";
+output += "Age: " + person.age + "<br><br>";
+
+// Add new property
+person.city = "Mumbai";
+
+// After adding city
+output += "<b>After Adding City:</b><br>";
+output += "Name: " + person.name + "<br>";
+output += "Age: " + person.age + "<br>";
+output += "City: " + person.city;
+
+document.getElementById("demo").innerHTML = output;
+</script>
+
+</body>
+</html>

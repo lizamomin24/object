@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Property</title>
+    <style>
+        body{
+            font-family: Arial;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Update Laptop Price</h2>
+
+<p id="demo"></p>
+
+<script>
+let laptop = {
+    brand: "Dell",
+    price: 50000
+};
+
+let output = "<b>Before Update:</b><br>";
+output += "Brand: " + laptop.brand + "<br>";
+output += "Price: " + laptop.price + "<br><br>";
+
+laptop.price = 55000;
+
+output += "<b>After Update:</b><br>";
+output += "Brand: " + laptop.brand + "<br>";
+output += "Price: " + laptop.price;
+
+document.getElementById("demo").innerHTML = output;
+</script>
+
+</body>
+</html>

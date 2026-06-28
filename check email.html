@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Check Email Property</title>
+    <style>
+        body{
+            font-family: Arial;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Check Email Property</h2>
+
+Enter Name:
+<input type="text" id="name"><br><br>
+
+Enter Email:
+<input type="email" id="email"><br><br>
+
+<button onclick="checkEmail()">Check</button>
+
+<p id="demo"></p>
+
+<script>
+
+function checkEmail(){
+
+    let user={
+        name:document.getElementById("name").value,
+        email:document.getElementById("email").value
+    };
+
+    if(user.email!=""){
+        document.getElementById("demo").innerHTML="Email Property Exists";
+    }
+    else{
+        document.getElementById("demo").innerHTML="Email Property Does Not Exist";
+    }
+}
+
+</script>
+
+</body>
+</html>

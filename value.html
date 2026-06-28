@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sum of Marks</title>
+<style>
+body{
+    font-family: Arial;
+    padding:20px;
+}
+</style>
+</head>
+<body>
+
+<h2>Marks Object</h2>
+<p id="demo"></p>
+
+<script>
+let marks = {
+    Maths: 90,
+    Science: 80,
+    English: 85
+};
+
+let sum = 0;
+
+for(let subject in marks){
+    sum += marks[subject];
+}
+
+document.getElementById("demo").innerHTML =
+"Total Marks: " + sum;
+</script>
+
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delete Property</title>
+    <style>
+        body{
+            font-family: Arial;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Delete Salary Property</h2>
+
+<p id="demo"></p>
+
+<script>
+let employee = {
+    name: "Ravi",
+    salary: 40000,
+    department: "IT"
+};
+
+let output = "<b>Before Delete:</b><br>";
+output += JSON.stringify(employee) + "<br><br>";
+
+delete employee.salary;
+
+output += "<b>After Delete:</b><br>";
+output += JSON.stringify(employee);
+
+document.getElementById("demo").innerHTML = output;
+</script>
+
+</body>
+</html>

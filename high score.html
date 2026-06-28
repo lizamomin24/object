@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Highest Score</title>
+    <style>
+        body{
+            font-family: Arial;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Find Highest Score</h2>
+
+Student 1 Name:
+<input type="text" id="name1"><br><br>
+
+Student 1 Score:
+<input type="number" id="score1"><br><br>
+
+Student 2 Name:
+<input type="text" id="name2"><br><br>
+
+Student 2 Score:
+<input type="number" id="score2"><br><br>
+
+Student 3 Name:
+<input type="text" id="name3"><br><br>
+
+Student 3 Score:
+<input type="number" id="score3"><br><br>
+
+<button onclick="highestScore()">Find Topper</button>
+
+<p id="demo"></p>
+
+<script>
+
+function highestScore(){
+
+    let scores={};
+
+    scores[document.getElementById("name1").value]=Number(document.getElementById("score1").value);
+    scores[document.getElementById("name2").value]=Number(document.getElementById("score2").value);
+    scores[document.getElementById("name3").value]=Number(document.getElementById("score3").value);
+
+    let highest=0;
+    let topper="";
+
+    for(let student in scores){
+        if(scores[student]>highest){
+            highest=scores[student];
+            topper=student;
+        }
+    }
+
+    document.getElementById("demo").innerHTML=
+    "Topper: "+topper+
+    "<br>Highest Score: "+highest;
+
+}
+
+</script>
+
+</body>
+</html>
